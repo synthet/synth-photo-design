@@ -1,7 +1,7 @@
 ---
 name: design-tokens
 description: >-
-  Edit @synthet/image-scoring-design tokens, build the package, verify CSS/TS
+  Edit @synthet/synth-photo-design tokens, build the package, verify CSS/TS
   exports, and coordinate consumer bumps across image-scoring-backend and
   image-scoring-gallery. Use when changing src/tokens.json, embedding icons,
   palette, publishing the design package, or cross-repo token sync.
@@ -12,7 +12,7 @@ description: >-
 ## When to apply
 
 - Editing **`src/tokens.json`**, embedding mascots, or package TS exports
-- Publishing or tagging `@synthet/image-scoring-design`
+- Publishing or tagging `@synthet/synth-photo-design`
 - Cross-repo sync after token or icon contract changes
 
 ## Read first
