@@ -1,7 +1,8 @@
 {
   "name": "@synthet/synth-photo-design",
   "version": "2.0.0",
-  "description": "Shared VS Code Dark+ design tokens and UI constants for Vexlum Scoring apps",
+  "description": "Shared VS Code Dark+ design tokens and UI constants for Synth Photo apps",
+  "homepage": "https://synthet.github.io",
   "type": "module",
   "sideEffects": [
     "*.css"
