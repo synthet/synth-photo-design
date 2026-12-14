@@ -1,6 +1,6 @@
 # @synthet/synth-photo-design
 
-Shared **VS Code Dark+** design tokens and UI constants for **Vexlum Scoring** (`image-scoring-pipeline` React SPA, `image-scoring-gallery` Electron app, and Gradio operator surfaces).
+Shared **VS Code Dark+** design tokens and UI constants for the **Synth Photo** apps (`synth-photo-engine` React SPA, `synth-photo-gallery` Electron app, and Gradio operator surfaces).
 
 **Canonical token source:** `src/tokens.json` — CSS and TypeScript artifacts are generated from this file.
 
@@ -16,10 +16,10 @@ Shared **VS Code Dark+** design tokens and UI constants for **Vexlum Scoring** (
 npm install
 ```
 
-**Local sibling layout** (`image-scoring-ui` next to backend and gallery):
+**Local sibling layout** (a clone of this repo, `synth-photo-design`, next to the engine and gallery):
 
 ```json
-"@synthet/synth-photo-design": "file:../image-scoring-ui"
+"@synthet/synth-photo-design": "file:../synth-photo-design"
 ```
 
 Run `npm run build` in this repo before `npm install` in consumers so `dist/` exists.
