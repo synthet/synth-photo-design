@@ -1,6 +1,8 @@
-# @synthet/synth-photo-design
+<img src="assets/icon-256.png" width="96" height="96" alt="Synth Photo Design icon">
 
-Shared **VS Code Dark+** design tokens and UI constants for the **Synth Photo** apps (`synth-photo-engine` React SPA, `synth-photo-gallery` Electron app, and Gradio operator surfaces).
+# Synth Photo Design
+
+Shared **VS Code Dark+** design tokens and UI constants for the **Synth Photo** apps (`synth-photo-engine` React SPA, `synth-photo-gallery` Electron app, and Gradio operator surfaces). The package is `@synthet/synth-photo-design`.
 
 **Canonical token source:** `src/tokens.json` — CSS and TypeScript artifacts are generated from this file.
 
